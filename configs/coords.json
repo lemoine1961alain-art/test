@@ -1,0 +1,74 @@
+{
+  "crop": [
+    64,
+    70,
+    420,
+    352
+  ],
+  "popup_rects": {
+    "nom": [
+      10,
+      10,
+      100,
+      30
+    ],
+    "niveau": [
+      10,
+      30,
+      80,
+      50
+    ],
+    "type": [
+      10,
+      50,
+      120,
+      70
+    ],
+    "prix_moyen": [
+      10,
+      70,
+      120,
+      90
+    ],
+    "lots": [
+      {
+        "lot": [
+          10,
+          90,
+          40,
+          110
+        ],
+        "prix": [
+          60,
+          90,
+          140,
+          110
+        ]
+      }
+    ]
+  },
+  "equip_price_rects": [
+    [
+      131,
+      236,
+      283,
+      263
+    ],
+    [
+      131,
+      263,
+      283,
+      288
+    ]
+  ],
+  "capture": {
+    "color_tolerance_pct": 50,
+    "click_delay": 0.3,
+    "debounce": 0.3
+  },
+  "processing": {
+    "ocr_scale": 3,
+    "cpu_workers": 8,
+    "batch_size": 4
+  }
+}
